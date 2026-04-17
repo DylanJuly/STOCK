@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic-settings==2.5.2
+sqlalchemy==2.0.35
+pandas==2.2.3
+akshare==1.18.44
+requests==2.32.3
+beautifulsoup4==4.12.3
+selenium==4.30.0
